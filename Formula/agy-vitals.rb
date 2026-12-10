@@ -7,17 +7,17 @@ class AgyVitals < Formula
     depends_on arch: :arm64
 
     url "https://github.com/2fa0/agy-vitals/releases/download/v0.6.1/agy-statusline-macos-arm64.tar.gz"
-    sha256 "aae823be94b8822d03dcb296949c4bbe4f40cdbc2ab2cef3dfd6408c155f796b"
+    sha256 "975d86f9af303feeb5dd15a748985e688df92c456e379600f03675638bdd35bb"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/2fa0/agy-vitals/releases/download/v0.6.1/agy-statusline-linux-x64.tar.gz"
-      sha256 "926967d0a53b58596dffe061d2618c904a9799e45842bd1fb529353d26fbde06"
+      sha256 "c2be1f7324a7ce39c6dbc9b60c0dfb8a1a7eb7f68161d6decfa0f1fcf7da6e7c"
     end
     on_arm do
       url "https://github.com/2fa0/agy-vitals/releases/download/v0.6.1/agy-statusline-linux-arm64.tar.gz"
-      sha256 "52715a853a0e41c0cc5a628dd8029ac2eda603ed79a20f0c4d7730eeefeaaf45"
+      sha256 "6427dbd8d183f7e6daaab6970c2402e8df2f7fb93dfe028df4dc9f5a2836f1f6"
     end
   end
 
