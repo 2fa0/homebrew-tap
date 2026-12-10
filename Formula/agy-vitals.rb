@@ -1,23 +1,23 @@
 class AgyVitals < Formula
   desc "Real-time macOS Notch, Desktop Panel & CLI Statusline for Google Antigravity"
   homepage "https://github.com/2fa0/agy-vitals"
-  version "0.6.0"
+  version "0.6.1"
 
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/2fa0/agy-vitals/releases/download/v0.6.0/agy-statusline-macos-arm64.tar.gz"
-    sha256 "0d08041cdf58b4bb51652a302dac38cb2d9c49406b66db1efc24b62f64dc67a1"
+    url "https://github.com/2fa0/agy-vitals/releases/download/v0.6.1/agy-statusline-macos-arm64.tar.gz"
+    sha256 "aae823be94b8822d03dcb296949c4bbe4f40cdbc2ab2cef3dfd6408c155f796b"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/2fa0/agy-vitals/releases/download/v0.6.0/agy-statusline-linux-x64.tar.gz"
-      sha256 "8f5fd6553812b372d63b5ad2e4f7f2a98f3b6f812175c68ac5ba604321e0c6dc"
+      url "https://github.com/2fa0/agy-vitals/releases/download/v0.6.1/agy-statusline-linux-x64.tar.gz"
+      sha256 "926967d0a53b58596dffe061d2618c904a9799e45842bd1fb529353d26fbde06"
     end
     on_arm do
-      url "https://github.com/2fa0/agy-vitals/releases/download/v0.6.0/agy-statusline-linux-arm64.tar.gz"
-      sha256 "2fcc64c3458151eb5dd1db0844921d98a6c6f60ae2a6b1ff101a6d412faa3988"
+      url "https://github.com/2fa0/agy-vitals/releases/download/v0.6.1/agy-statusline-linux-arm64.tar.gz"
+      sha256 "52715a853a0e41c0cc5a628dd8029ac2eda603ed79a20f0c4d7730eeefeaaf45"
     end
   end
 
